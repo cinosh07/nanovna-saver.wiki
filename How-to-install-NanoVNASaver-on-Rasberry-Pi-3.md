@@ -20,12 +20,6 @@ To install with the original gui do this
 
 `git clone https://github.com/mihtjel/nanovna-saver`
 
-To install with the dark gui (HD Screen Only) do this.
-
-`git clone https://github.com/cinosh07/nanovna-saver`
-
-For the Dark UI HD, I will follow all the update from the original development branch NanoVNASaver https://github.com/mihtjel/nanovna-saver. I will not do function coding. Just making the gui easier to work with HD touchscreen. Do not activate auto update in this case. just do `git pull https://github.com/cinosh07/nanovna-saver` and then `pip3 install .` to do the update to the latest version. 
-
 `cd nanovna-saver`
 
 `pip3 install .`
@@ -33,6 +27,15 @@ For the Dark UI HD, I will follow all the update from the original development b
 Now from home directory in the subdirectory  nanovna-saver you have your start script that you launch this way
 
 `python ./nanovna-saver.py`
+
+## Dark HD Gui
+
+To install with the dark gui (HD Screen Only) instead of `git clone https://github.com/mihtjel/nanovna-saver` above do the following.
+
+`git clone https://github.com/cinosh07/nanovna-saver`
+
+For the Dark UI HD, I will follow all the update from the original development branch NanoVNASaver https://github.com/mihtjel/nanovna-saver. I will not do function coding. Just making the gui easier to work with HD touchscreen. Do not activate auto update in this case. just do `git pull https://github.com/cinosh07/nanovna-saver` and then `pip3 install .` to do the update to the latest version. 
+
 
 73
 Carl Tremblay - VA2SAJ
