@@ -8,8 +8,6 @@ Before trying to install anything from NanoVNASaver do the following. It's easie
 
 `sudo apt-get install python3.7 python3-pip`
 
-`sudo apt install python3; mkdir ~/bin; ln -s /usr/bin/python3 ~/bin/python`
-
 `alias python='/usr/bin/python3.7'`
 
 `~/.bashrc`
