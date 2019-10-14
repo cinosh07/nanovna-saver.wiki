@@ -35,4 +35,4 @@ Now from home directory in the subdirectory  nanovna-saver you have you start sc
 `python ./nanovna-saver.py`
 
 73
-Carl Tremblay VA2SAJ
+Carl Tremblay - VA2SAJ
