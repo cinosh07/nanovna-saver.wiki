@@ -22,7 +22,7 @@ Now you can install NanoVNASaver
 
 `pip3 install .`
 
-Now from home directoty in the subdirectory  nanovna-saver you have you start script that you launch this way
+Now from home directory in the subdirectory  nanovna-saver you have you start script that you launch this way
 
 `python ./nanovna-saver.py`
 
