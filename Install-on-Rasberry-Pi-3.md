@@ -5,16 +5,23 @@ To make NanoVNASaver Working on raspberry pi 3, you need to install dependencies
 Before trying to install anything from NanoVNASaver do the following. It's easier to start from a fresh rpi install, so you won't have conflict with dependencies versions.
 
 `sudo apt-update`
+
 `sudo apt-get install python3.7 python3-pip`
+
 `sudo apt install python3; mkdir ~/bin; ln -s /usr/bin/python3 ~/bin/python`
+
 `alias python='/usr/bin/python3.7'`
+
 `~/.bashrc`
+
 `sudo apt install python3-pyqt5 python3-pyqt5.qtwebkit pyqt5-dev pyqt5.qtserialport pyqt5.qsci pyqt5.qtquick pyqt5.qtx11extras`
 
 Now you can install NanoVNASaver
 
 `git clone https://github.com/mihtjel/nanovna-saver`
+
 `cd nanovna-saver`
+
 `pip3 install .`
 
 Now from home directoty in the subdirectory  nanovna-saver you have you start script that you launch this way
