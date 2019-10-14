@@ -24,7 +24,7 @@ To install with the dark gui (HD Screen Only) do this.
 
 `git clone https://github.com/cinosh07/nanovna-saver`
 
-I will follow all the update from the original NanoVNA but with a Dark HD Gui. I will not do function coding. Just making the gui easier to work with HD touchscreen.
+I will follow all the update from the original development branch NanoVNASaver but with a Dark HD Gui. I will not do function coding. Just making the gui easier to work with HD touchscreen.
 
 `cd nanovna-saver`
 
