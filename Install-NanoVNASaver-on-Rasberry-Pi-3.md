@@ -16,13 +16,15 @@ Before trying to install anything from NanoVNASaver do the following. It's easie
 
 Now you can install NanoVNASaver
 
-For the original gui do this
+To install with the original gui do this
+
 `git clone https://github.com/mihtjel/nanovna-saver`
 
-For the dark gui (HD Screen Only) do this. I will follow all the update from the original NanoVNA but adapted to the Dark HD Gui. I will not do function coding. Just making the gui easier to work with HD touchscreen.
+To install with the dark gui (HD Screen Only) do this.
 
 `git clone https://github.com/cinosh07/nanovna-saver`
 
+I will follow all the update from the original NanoVNA but with a Dark HD Gui. I will not do function coding. Just making the gui easier to work with HD touchscreen.
 
 `cd nanovna-saver`
 
@@ -32,3 +34,5 @@ Now from home directory in the subdirectory  nanovna-saver you have you start sc
 
 `python ./nanovna-saver.py`
 
+73
+Carl Tremblay VA2SAJ
