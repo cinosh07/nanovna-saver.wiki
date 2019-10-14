@@ -16,7 +16,13 @@ Before trying to install anything from NanoVNASaver do the following. It's easie
 
 Now you can install NanoVNASaver
 
+For the original gui do this
 `git clone https://github.com/mihtjel/nanovna-saver`
+
+For the dark gui (HD Screen Only) do this. I will follow all the update from the original NanoVNA but adapted to the Dark HD Gui. I will not do function coding. Just making the gui easier to work with HD touchscreen.
+
+`git clone https://github.com/cinosh07/nanovna-saver`
+
 
 `cd nanovna-saver`
 
