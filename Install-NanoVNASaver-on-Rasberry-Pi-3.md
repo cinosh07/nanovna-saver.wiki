@@ -30,7 +30,7 @@ I will follow all the update from the original development branch NanoVNASaver b
 
 `pip3 install .`
 
-Now from home directory in the subdirectory  nanovna-saver you have you start script that you launch this way
+Now from home directory in the subdirectory  nanovna-saver you have you start script that your launch this way
 
 `python ./nanovna-saver.py`
 
