@@ -2,7 +2,7 @@ To make NanoVNASaver Working on raspberry pi 3, you need to install dependencies
 
 # IMPORTANT ! 
 
-Before trying to install anything from NanoVNASaver do the following. It's easier to start from a fresh rpi install, so you won't have conflict with dependencies versions. If you have already tried to install before this procedure it will not work. Restart from fresh rpi install or clean everything from python, qt, pip, reinstall all of those and then restart the procedure.
+Before trying to install anything from NanoVNASaver do the following. It's easier to start from a fresh rpi install, so you won't have conflict with dependencies versions. If you have already tried to install before this procedure it will not work. Restart from fresh rpi install or clean and uninstall everything from python, qt, pip, reinstall all of those and then restart the procedure.
 
 `sudo apt-update`
 
