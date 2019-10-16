@@ -1,4 +1,4 @@
-To make NanoVNASaver Working on raspberry pi 3, you need to install dependencies from apt instead of pip. Pip doesn't make the difference between debian and raspian.
+To make NanoVNASaver Working on raspberry pi 3 and 4, you need to install dependencies from apt instead of pip. Pip doesn't make the difference between debian and raspian.
 
 # IMPORTANT ! 
 
