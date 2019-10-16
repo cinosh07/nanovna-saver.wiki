@@ -10,8 +10,7 @@ Before trying to install anything from NanoVNASaver do the following. It's easie
 
 `alias python='/usr/bin/python3.7'`
 
-> Optional
-`~/.bashrc`
+`~/.bashrc` //Optional
 
 `sudo apt install python3-pyqt5 python3-pyqt5.qtwebkit pyqt5-dev pyqt5.qtserialport pyqt5.qsci pyqt5.qtquick pyqt5.qtx11extras`
 
