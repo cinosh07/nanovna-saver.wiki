@@ -24,7 +24,9 @@ To install with the original gui do this
 `cd nanovna-saver`
 
 `pip3 install pyserial`
+
 `pip3 install pyqt` //Only for HD GUI
+
 `pip3 install numpy`
 
 Now from home directory in the subdirectory  nanovna-saver you have your start script that you launch this way
